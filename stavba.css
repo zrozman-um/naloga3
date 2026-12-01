@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 30px;
+    color: #1F4E79;
+}
+
+.stavba {
+    color: #1F4E79;
+    background-color: white;
+    border: 2px solid #1F4E79;
+    padding: 20px;
+    max-width: 600px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+a {
+    color: #1F4E79;
+}
